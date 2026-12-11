@@ -16,10 +16,7 @@ $(document).ready(function () {
     $(this).removeClass("w3-border w3-border-amber w3-pale-yellow");
   });
 
- 
-
-  
-  $(".btn-reserveer").mousedown(function () {
+ $(".btn-reserveer").mousedown(function () {
     $(this).removeClass("w3-indigo").addClass("w3-green");
     $(this).next(".bevestiging").removeClass("w3-hide");
   });
