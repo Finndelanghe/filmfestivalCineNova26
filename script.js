@@ -16,9 +16,7 @@ $(document).ready(function () {
     $(this).removeClass("w3-border w3-border-amber w3-pale-yellow");
   });
 
-  $(".favoriet").dblclick(function () {
-    
-  });
+ 
 
   
   $(".btn-reserveer").mousedown(function () {
