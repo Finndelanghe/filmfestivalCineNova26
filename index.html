@@ -4,110 +4,52 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CineNova Filmfestival</title>
-  <!-- W3.CSS (geen eigen CSS-bestand) -->
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <!-- jQuery -->
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
 <body class="w3-white">
 
-  <!-- Navigatiebalk (4 menu-items met w3-mobile + thema-knoppen) -->
-  <nav class="w3-bar w3-indigo">
-    <a href="#uitgelicht" class="w3-bar-item w3-button w3-mobile"><b>CineNova</b></a>
+  <!-- Navigatiebalk -->
+  <div class="w3-bar w3-indigo">
+    <a href="#uitgelicht" class="w3-bar-item w3-button w3-mobile">CineNova</a>
     <a href="#programma" class="w3-bar-item w3-button w3-mobile">Programma</a>
     <a href="#praktisch" class="w3-bar-item w3-button w3-mobile">Praktisch</a>
     <a href="#tickets" class="w3-bar-item w3-button w3-mobile">Tickets</a>
 
-    <div class="w3-bar-item w3-right w3-mobile" style="padding:4px 8px;">
-      <button id="btn-licht" type="button" class="w3-button w3-white w3-text-black"><b>Lichte modus</b></button>
-      <button id="btn-donker" type="button" class="w3-button w3-black w3-text-white"><b>Donkere modus</b></button>
+    <div class="w3-bar-item w3-right w3-mobile">
+      <button id="btn-licht" type="button" class="w3-button w3-white w3-text-black">Lichte modus</button>
+      <button id="btn-donker" type="button" class="w3-button w3-black w3-text-white">Donkere modus</button>
     </div>
-  </nav>
+  </div>
 
   <!-- Hoofdcontainer -->
-  <main id="hoofdcontainer" class="w3-content w3-container w3-padding-16 w3-margin-top" style="max-width:1050px;">
+  <div id="hoofdcontainer" class="w3-content w3-container w3-padding w3-margin-top" style="max-width:1000px;">
 
     <!-- Sectie 1: Uitgelichte film (w3-half) -->
-    <section id="uitgelicht" class="w3-section">
-      <div class="w3-row-padding">
-        <!-- Links: Poster -->
-        <div class="w3-half w3-margin-bottom">
-          <img
-            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='740' viewBox='0 0 500 740'><defs><linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0%25' stop-color='%23090d26'/><stop offset='55%25' stop-color='%23251654'/><stop offset='100%25' stop-color='%235a1868'/></linearGradient></defs><rect width='500' height='740' fill='url(%23sky)'/><circle cx='325' cy='185' r='82' fill='%232979ff' opacity='0.9'/><ellipse cx='325' cy='185' rx='135' ry='22' fill='none' stroke='%2382b1ff' stroke-width='5' transform='rotate(-18 325 185)'/><text x='250' y='325' fill='%23e0e0e0' font-size='13' font-family='Arial,sans-serif' letter-spacing='3' text-anchor='middle'>HET SIGNAAL KOMT VAN DE ANDERE KANT</text><text x='250' y='385' fill='%23ffffff' font-size='56' font-weight='bold' font-family='Arial,sans-serif' letter-spacing='4' text-anchor='middle'>HORIZON</text><text x='250' y='440' fill='%23b39ddb' font-size='44' font-weight='bold' font-family='Arial,sans-serif' letter-spacing='12' text-anchor='middle'>2099</text><path d='M160 545 L250 475 L250 535 L250 475 L340 545' fill='none' stroke='%2380deea' stroke-width='4'/><path d='M195 545 L250 502 L305 545' fill='none' stroke='%2380deea' stroke-width='4'/><polygon points='0,655 110,565 210,620 250,550 290,625 400,560 500,645 500,740 0,740' fill='%23080614'/><line x1='250' y1='515' x2='250' y2='565' stroke='%23080614' stroke-width='5'/><line x1='228' y1='532' x2='272' y2='532' stroke='%23080614' stroke-width='4'/><text x='250' y='692' fill='%23e0e0e0' font-size='13' font-family='Arial,sans-serif' letter-spacing='3' text-anchor='middle'>EEN FILM VAN ELENA VANCE</text><text x='250' y='716' fill='%23bdbdbd' font-size='12' font-family='Arial,sans-serif' letter-spacing='2' text-anchor='middle'>OPENINGSFILM · CINENOVA FILMFESTIVAL</text></svg>"
-            alt="Poster van Horizon 2099"
-            class="w3-image w3-card-4 favoriet-doel"
-            style="width:100%; cursor:pointer;">
-        </div>
+    <div id="uitgelicht" class="w3-row-padding w3-section">
+      <div class="w3-half">
+        <img src="poster.jpg" alt="Poster Horizon 2099" class="w3-image w3-card-4 favoriet" style="width:100%;">
+      </div>
 
-        <!-- Rechts: Beschrijving met rand en titelkleur -->
-        <div class="w3-half w3-margin-bottom">
-          <div class="w3-container w3-padding-24 w3-border w3-border-blue-grey">
-            <h2 class="w3-xxlarge w3-text-indigo favoriet-doel" style="margin-top:0; cursor:pointer;">
-              Openingsfilm: Horizon 2099
-            </h2>
-            <p class="w3-large">
-              Een meeslepende sci-fi thriller over een groep wetenschappers die een signaal uit een parallelle wereld opvangen.
-            </p>
-            <p>
-              <b>Regie:</b> Elena Vance | <b>Duur:</b> 138 min.
-            </p>
-            <p class="w3-text-grey">
-              <i>Tip: Dubbelklik op een filmtitel hieronder om hem als favoriet te markeren!</i>
-            </p>
-          </div>
+      <div class="w3-half">
+        <div class="w3-container w3-padding-24 w3-border w3-border-blue-grey">
+          <h2 class="w3-xxlarge w3-text-indigo favoriet">Openingsfilm: Horizon 2099</h2>
+          <p>Een meeslepende sci-fi thriller over een groep wetenschappers die een signaal uit een parallelle wereld opvangen.</p>
+          <p><b>Regie:</b> Elena Vance | <b>Duur:</b> 138 min.</p>
+          <p class="w3-text-grey"><i>Tip: Dubbelklik op een filmtitel hieronder om hem als favoriet te markeren!</i></p>
         </div>
       </div>
-    </section>
+    </div>
 
     <!-- Sectie 2: Programmaoverzicht (w3-third) -->
-    <section id="programma" class="w3-section w3-padding-top">
-      <h2 class="w3-xxlarge w3-text-indigo" style="margin-bottom:16px;">Festivalprogramma</h2>
+    <div id="programma" class="w3-section">
+      <h2 class="w3-xxlarge w3-text-indigo">Festivalprogramma</h2>
 
       <div class="w3-row-padding">
-        <!-- Filmkaart 1 -->
+        <!-- Kaart 1 -->
         <div class="w3-third w3-margin-bottom">
           <div class="w3-card filmkaart">
-            <img
-              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='230' viewBox='0 0 400 230'><rect width='400' height='230' fill='%23101538'/><circle cx='305' cy='52' r='22' fill='%23fff8e1'/><polygon points='0,230 95,95 190,230' fill='%23283593'/><polygon points='115,230 220,80 325,230' fill='%231a237e'/><polygon points='220,80 196,115 212,120 220,108 228,120 244,115' fill='%23ffffff'/><rect x='0' y='168' width='400' height='12' fill='%23263238'/><rect x='25' y='142' width='190' height='24' rx='3' fill='%230d47a1'/><rect x='38' y='149' width='14' height='8' fill='%23ffd54f'/><rect x='62' y='149' width='14' height='8' fill='%23ffd54f'/><rect x='86' y='149' width='14' height='8' fill='%23ffd54f'/><rect x='110' y='149' width='14' height='8' fill='%23ffd54f'/><rect x='134' y='149' width='14' height='8' fill='%23ffd54f'/><rect x='158' y='149' width='14' height='8' fill='%23ffd54f'/><rect x='182' y='149' width='14' height='8' fill='%23ffd54f'/></svg>"
-              alt="De Laatste Trein"
-              style="width:100%; display:block;">
-            <div class="w3-container w3-padding-16">
-              <h3 class="w3-xlarge favoriet-doel" style="margin-top:4px; cursor:pointer;">De Laatste Trein</h3>
-              <p>Een spannend drama dat zich volledig afspeelt tijdens een nachtelijke treinrit door de Alpen.</p>
-              <button type="button" class="w3-button w3-indigo w3-margin-top btn-reserveer">
-                Reserveer ticket
-              </button>
-              <p class="w3-text-green w3-small w3-hide bevestiging" style="margin-top:8px;">
-                <b>Ticket gereserveerd!</b>
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Filmkaart 2 -->
-        <div class="w3-third w3-margin-bottom">
-          <div class="w3-card filmkaart">
-            <img
-              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='230' viewBox='0 0 400 230'><defs><linearGradient id='sunset' x1='0' y1='0' x2='0' y2='1'><stop offset='0%25' stop-color='%2328144a'/><stop offset='55%25' stop-color='%23882468'/><stop offset='100%25' stop-color='%23e85d4a'/></linearGradient></defs><rect width='400' height='230' fill='url(%23sunset)'/><rect x='12' y='120' width='48' height='110' fill='%23160b24'/><rect x='66' y='82' width='58' height='148' fill='%23160b24'/><rect x='132' y='138' width='64' height='92' fill='%23160b24'/><rect x='204' y='74' width='66' height='156' fill='%23160b24'/><rect x='278' y='112' width='54' height='118' fill='%23160b24'/><rect x='340' y='92' width='48' height='138' fill='%23160b24'/><rect x='80' y='100' width='8' height='8' fill='%23ffca28'/><rect x='100' y='125' width='8' height='8' fill='%23ffca28'/><rect x='220' y='95' width='8' height='8' fill='%23ffca28'/><rect x='245' y='115' width='8' height='8' fill='%23ffca28'/><path d='M218 195 Q228 178 238 195 T258 195' fill='none' stroke='%2300e5ff' stroke-width='4'/></svg>"
-              alt="Schaduw van de Stad"
-              style="width:100%; display:block;">
-            <div class="w3-container w3-padding-16">
-              <h3 class="w3-xlarge favoriet-doel" style="margin-top:4px; cursor:pointer;">Schaduw van de Stad</h3>
-              <p>Documentaire over verborgen architectuur en straatcultuur in Europese grootsteden.</p>
-              <button type="button" class="w3-button w3-indigo w3-margin-top btn-reserveer">
-                Reserveer ticket
-              </button>
-              <p class="w3-text-green w3-small w3-hide bevestiging" style="margin-top:8px;">
-                <b>Ticket gereserveerd!</b>
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Filmkaart 3 -->
-        <div class="w3-third w3-margin-bottom">
-          <div class="w3-card filmkaart">
-            <img
-              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='230' viewBox='0 0 400 230'><rect width='400' height='62' fill='%23e0f7fa'/><rect y='62' width='400' height='138' fill='%2300acc1'/><rect y='200' width='400' height='30' fill='%23d7a86e'/><path d='M255 158 L355 158 L340 185 L270 185 Z' fill='%235d4037'/><line x1='305' y1='115' x2='305' y2='158' stroke='%233e2723' stroke-width='4'/><polygon points='305,118 338,142 305,142' fill='%23ef5350'/><circle cx='215' cy='82' r='6' fill='%23263238'/><line x1='215' y1='88' x2='215' y2='112' stroke='%23263238' stroke-width='4'/><circle cx='236' cy='94' r='5' fill='%23263238'/><line x1='236' y1='99' x2='236' y2='118' stroke='%23263238' stroke-width='3.5'/></svg>"
-              alt="Echo's in het Water"
-              style="width:100%; display:block;">
+            <img src="film1.jpg" alt="De Laatste Trein" style="width:100%;">
+            <div class="w3-container w3-padding">
+              <h3 class="w3-xlarge favoriet">De Laatste Trein</h3>
+              <p>Een spannend drama dat zich volledig
