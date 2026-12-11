@@ -15,11 +15,8 @@
     <a href="#programma" class="w3-bar-item w3-button w3-mobile">Programma</a>
     <a href="#praktisch" class="w3-bar-item w3-button w3-mobile">Praktisch</a>
     <a href="#tickets" class="w3-bar-item w3-button w3-mobile">Tickets</a>
-
-    <div class="w3-bar-item w3-right w3-mobile">
-      <button id="btn-licht" type="button" class="w3-button w3-white w3-text-black">Lichte modus</button>
-      <button id="btn-donker" type="button" class="w3-button w3-black w3-text-white">Donkere modus</button>
-    </div>
+    <button id="btn-donker" type="button" class="w3-bar-item w3-button w3-right w3-mobile w3-black w3-text-white">Donkere modus</button>
+    <button id="btn-licht" type="button" class="w3-bar-item w3-button w3-right w3-mobile w3-white w3-text-black">Lichte modus</button>
   </div>
 
   <!-- Hoofdcontainer -->
@@ -28,28 +25,70 @@
     <!-- Sectie 1: Uitgelichte film (w3-half) -->
     <div id="uitgelicht" class="w3-row-padding w3-section">
       <div class="w3-half">
-        <img src="poster_hopofdfilm.jpg" alt="Poster Horizon 2099" class="w3-image w3-card-4 favoriet" style="width:100%;">
+        <img src="poster.jpg" alt="Poster Horizon 2099" class="w3-image w3-card-4 favoriet" style="width:100%;">
       </div>
 
-      <div class="w3-half">
-        <div class="w3-container w3-padding-24 w3-border w3-border-blue-grey">
-          <h2 class="w3-xxlarge w3-text-indigo favoriet">Openingsfilm: Horizon 2099</h2>
-          <p>Een meeslepende sci-fi thriller over een groep wetenschappers die een signaal uit een parallelle wereld opvangen.</p>
-          <p><b>Regie:</b> Elena Vance | <b>Duur:</b> 138 min.</p>
-          <p class="w3-text-grey"><i>Tip: Dubbelklik op een filmtitel hieronder om hem als favoriet te markeren!</i></p>
-        </div>
+      <div class="w3-half w3-container w3-padding-24 w3-border w3-border-blue-grey">
+        <h2 class="w3-xxlarge w3-text-indigo favoriet">Openingsfilm: Horizon 2099</h2>
+        <p>Een meeslepende sci-fi thriller over een groep wetenschappers die een signaal uit een parallelle wereld opvangen.</p>
+        <p><b>Regie:</b> Elena Vance | <b>Duur:</b> 138 min.</p>
+        <p class="w3-text-grey"><i>Tip: Dubbelklik op een filmtitel hieronder om hem als favoriet te markeren!</i></p>
       </div>
     </div>
 
     <!-- Sectie 2: Programmaoverzicht (w3-third) -->
-    <div id="programma" class="w3-section">
-      <h2 class="w3-xxlarge w3-text-indigo">Festivalprogramma</h2>
+    <div id="programma" class="w3-row-padding w3-section">
+      <h2 class="w3-xxlarge w3-text-indigo w3-container">Festivalprogramma</h2>
 
-      <div class="w3-row-padding">
-        <!-- Kaart 1 -->
-        <div class="w3-third w3-margin-bottom">
-          <div class="w3-card filmkaart">
-            <img src="film1.jpg" alt="De Laatste Trein" style="width:100%;">
-            <div class="w3-container w3-padding">
-              <h3 class="w3-xlarge favoriet">De Laatste Trein</h3>
-              <p>Een spannend drama dat zich volledig
+      <div class="w3-third w3-margin-bottom">
+        <div class="w3-card filmkaart">
+          <img src="film1.jpg" alt="De Laatste Trein" style="width:100%;">
+          <h3 class="w3-xlarge w3-container favoriet">De Laatste Trein</h3>
+          <p class="w3-container">Een spannend drama dat zich volledig afspeelt tijdens een nachtelijke treinrit door de Alpen.</p>
+          <button type="button" class="w3-button w3-indigo w3-margin btn-reserveer">Reserveer ticket</button>
+          <p class="w3-container w3-text-green w3-small w3-hide bevestiging"><b>Ticket gereserveerd!</b></p>
+        </div>
+      </div>
+
+      <div class="w3-third w3-margin-bottom">
+        <div class="w3-card filmkaart">
+          <img src="film2.jpg" alt="Schaduw van de Stad" style="width:100%;">
+          <h3 class="w3-xlarge w3-container favoriet">Schaduw van de Stad</h3>
+          <p class="w3-container">Documentaire over verborgen architectuur en straatcultuur in Europese grootsteden.</p>
+          <button type="button" class="w3-button w3-indigo w3-margin btn-reserveer">Reserveer ticket</button>
+          <p class="w3-container w3-text-green w3-small w3-hide bevestiging"><b>Ticket gereserveerd!</b></p>
+        </div>
+      </div>
+
+      <div class="w3-third w3-margin-bottom">
+        <div class="w3-card filmkaart">
+          <img src="film3.jpg" alt="Echo's in het Water" style="width:100%;">
+          <h3 class="w3-xlarge w3-container favoriet">Echo's in het Water</h3>
+          <p class="w3-container">Poëtische familiefilm over twee broers die een geheimzinnig scheepswrak ontdekken.</p>
+          <button type="button" class="w3-button w3-indigo w3-margin btn-reserveer">Reserveer ticket</button>
+          <p class="w3-container w3-text-green w3-small w3-hide bevestiging"><b>Ticket gereserveerd!</b></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sectie 3: Praktische info & Ticketstatus (w3-quarter & w3-rest) -->
+    <div id="praktisch" class="w3-row w3-border w3-border-blue-grey w3-section">
+      <div class="w3-quarter w3-indigo w3-container w3-padding">
+        <h3 class="w3-large">Openingsuren</h3>
+        <p class="w3-small">Vrijdag: 18:00 - 00:00</p>
+        <p class="w3-small">Zaterdag: 13:00 - 01:00</p>
+        <p class="w3-small">Zondag: 13:00 - 22:00</p>
+      </div>
+
+      <div id="tickets" class="w3-rest w3-container w3-padding">
+        <h3 class="w3-large w3-text-indigo">Locatie &amp; Ticketvoorwaarden</h3>
+        <p>Alle vertoningen vinden plaats in Cultuurcentrum De Brug.</p>
+        <p>Studenten op vertoon van hun leerlingkaart krijgen 50% korting aan de kassa.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
